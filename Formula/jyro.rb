@@ -1,15 +1,15 @@
 class Jyro < Formula
   desc "Command line interpreter for the Jyro language"
   homepage "https://github.com/realtree-systems/jyro-cli"
-  version "1.0.0-rc.3"
+  version "1.0.0-rc.4"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/realtree-systems/jyro-cli/releases/download/v1.0.0-rc.3/jyro-macos-arm64.tar.gz"
-      sha256 "a400f2bc843477283f64e1d95e8e77169c2f8396d852012bf17dd92fb2407183"
+      url "https://github.com/realtree-systems/jyro-cli/releases/download/v1.0.0-rc.4/jyro-macos-arm64.tar.gz"
+      sha256 "14b69c45c242448c98caf011c8e4dede954e11048c9870fb1e685f994be0996b"
     else
-      url "https://github.com/realtree-systems/jyro-cli/releases/download/v1.0.0-rc.3/jyro-macos-x64.tar.gz"
-      sha256 "a5a146f34bb0899792576c9de1ab40b9d122a4567050e70a4e42904fe441b15c"
+      url "https://github.com/realtree-systems/jyro-cli/releases/download/v1.0.0-rc.4/jyro-macos-x64.tar.gz"
+      sha256 "c27b10a7433e146b6cbd1d429cee4447935d4188f77d1345719a47bcc0c4992b"
     end
   end
 
