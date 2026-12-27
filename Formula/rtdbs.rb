@@ -5,18 +5,18 @@
 class Rtdbs < Formula
   desc "Command-line tool for RealTreeDB Server"
   homepage "https://www.realtreedb.com"
-  version "0.1.4"
+  version "0.1.5"
   license :cannot_represent
 
   depends_on :macos
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/realtree-systems/realtreedb-server-releases/releases/download/rtdbs-v0.1.4/rtdbs-macos-arm64.tar.gz"
-      sha256 "4638e931af0694d62f694de3293df938e9bca459e749209d38b9e8ccf5c11a20"
+      url "https://github.com/realtree-systems/realtreedb-server-releases/releases/download/rtdbs-v0.1.5/rtdbs-macos-arm64.tar.gz"
+      sha256 "1c09fc30fda108f6944b3e12562bbf77ca6e29057a04f3d4864d24ea6f3dbcf2"
     else
-      url "https://github.com/realtree-systems/realtreedb-server-releases/releases/download/rtdbs-v0.1.4/rtdbs-macos-x64.tar.gz"
-      sha256 "b4a380962da370a383049c9af7484e1d8130dc391785ddbb85a1db0e5028f2f1"
+      url "https://github.com/realtree-systems/realtreedb-server-releases/releases/download/rtdbs-v0.1.5/rtdbs-macos-x64.tar.gz"
+      sha256 "4f8260b228ca401c098558ca844375b484327884b0ec6ec33091242bcea31f8c"
     end
   end
 
